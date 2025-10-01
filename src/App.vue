@@ -55,10 +55,8 @@ const preferences = questionsData.preferences
 // view: 'start' | 'test' | 'result'
 const view = ref('start')
 
-// svar
 const answers = reactive({})
 
-// poengsummering
 const scores = reactive({ red: 0, blue: 0, green: 0 })
 
 const allAnswered = computed(() => questions.every(q => answers[q.id]))
