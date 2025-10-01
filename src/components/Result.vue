@@ -21,23 +21,33 @@
 
 <script setup>
 import { computed } from 'vue'
-const props = defineProps({ scores: Object, preferences: Object })
+
+const props = defineProps({
+  scores: {
+    type: Object,
+    required: true
+  },
+  preferences: {
+    type: Object,
+    required: true
+  },
+  totalQuestions: {
+    type: Number,
+    default: 6
+  },
+  scoringPositive: {
+    type: Number,
+    default: 3
+  }
+})
 
 const sortedScores = computed(() => Object.entries(props.scores).sort((a, b) => b[1] - a[1]))
 
-// Antall spørsmål hentes dynamisk hvis mulig; her gjør vi et forsiktig forsøk:
-const totalQuestions = (() => {
-  // Hvis props.scores eksisterer med totals og vi kjenner still till antall spørsmål?
-  // Faller tilbake til 6 hvis ikke kjent (JSON-en din har 6).
-  return 6
-})()
-
-const scoringPositive = 3
-const maxPossible = totalQuestions * scoringPositive
+const maxPossible = computed(() => props.totalQuestions * props.scoringPositive)
 
 function percentFor(key) {
   const v = props.scores[key] ?? 0
-  return maxPossible ? Math.max(0, (v / maxPossible) * 100) : 0
+  return maxPossible.value ? Math.max(0, (v / maxPossible.value) * 100) : 0
 }
 </script>
 

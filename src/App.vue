@@ -26,7 +26,13 @@
 
         <!-- RESULT VIEW -->
         <section v-if="view === 'result'" class="container result-screen">
-          <Result :scores="scores" :preferences="preferences" @back-to-start="goToStart" />
+          <Result
+            :scores="scores"
+            :preferences="preferences"
+            :totalQuestions="questions.length"
+            :scoringPositive="scoringPositive"
+            @back-to-start="goToStart"
+          />
           <div class="result-actions">
             <button class="secondary" @click="retakeTest">Ta testen på nytt</button>
             <button class="tertiary" @click="goToStart">Tilbake til startskjermen</button>
@@ -53,7 +59,7 @@ const view = ref('start')
 const answers = reactive({})
 
 // poengsummering
-const scores = reactive({ rod: 0, bla: 0, groenn: 0 })
+const scores = reactive({ red: 0, blue: 0, green: 0 })
 
 const allAnswered = computed(() => questions.every(q => answers[q.id]))
 
@@ -94,9 +100,9 @@ function clearAnswers() {
 }
 
 function clearScores() {
-  scores.rod = 0
-  scores.bla = 0
-  scores.groenn = 0
+  scores.red = 0
+  scores.blue = 0
+  scores.green = 0
 }
 </script>
 

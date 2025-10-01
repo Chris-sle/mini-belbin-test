@@ -1,8 +1,8 @@
 {
   "preferences": {
-    "rod": "Rød (relasjonell)",
-    "bla": "Blå (struktur/logikk)",
-    "groenn": "Grønn (endring/visjon)"
+    "red": "Rød (relasjonell)",
+    "blue": "Blå (struktur/logikk)",
+    "green": "Grønn (endring/visjon)"
   },
   "scoringScheme": {
     "positive": 3,
@@ -18,17 +18,17 @@
         {
           "label": "A",
           "text": "Ta en prat for å høre hvordan hen har det og få folk til å føle seg inkludert.",
-          "points": { "rod": 3, "bla": -1, "groenn": -1 }
+          "points": { "red": 3, "blue": -1, "green": -1 }
         },
         {
           "label": "B",
           "text": "Sjekke om rollefordelingen og oppgavene er klare, slik at vedkommende vet hva som forventes.",
-          "points": { "rod": -1, "bla": 3, "groenn": -1 }
+          "points": { "red": -1, "blue": 3, "green": -1 }
         },
         {
           "label": "C",
           "text": "Foreslå en ny aktivitet eller idé som kan vekke engasjement og nysgjerrighet.",
-          "points": { "rod": -1, "bla": -1, "groenn": 3 }
+          "points": { "red": -1, "blue": -1, "green": 3 }
         }
       ]
     },
@@ -40,17 +40,17 @@
         {
           "label": "A",
           "text": "Gi personlig anerkjennelse og fremheve vedkommendes bidrag overfor teamet.",
-          "points": { "rod": 3, "bla": -1, "groenn": -1 }
+          "points": { "red": 3, "blue": -1, "green": -1 }
         },
         {
           "label": "B",
           "text": "Dokumentere innsatsen med konkrete resultater og gi skriftlig tilbakemelding.",
-          "points": { "rod": -1, "bla": 3, "groenn": -1 }
+          "points": { "red": -1, "blue": 3, "green": -1 }
         },
         {
           "label": "C",
           "text": "Bruke situasjonen til å diskutere nye muligheter eller større mål for fremtiden.",
-          "points": { "rod": -1, "bla": -1, "groenn": 3 }
+          "points": { "red": -1, "blue": -1, "green": 3 }
         }
       ]
     },
@@ -62,17 +62,17 @@
         {
           "label": "A",
           "text": "Snakke med alle for å få med følelsene og sikre at alle blir hørt.",
-          "points": { "rod": 3, "bla": -1, "groenn": -1 }
+          "points": { "red": 3, "blue": -1, "green": -1 }
         },
         {
           "label": "B",
           "text": "Lage en tydelig vurderingsmatrise med kriterier, data og konsekvensanalyse.",
-          "points": { "rod": -1, "bla": 3, "groenn": -1 }
+          "points": { "red": -1, "blue": 3, "green": -1 }
         },
         {
           "label": "C",
           "text": "Vurdere om vi trenger en ny retning eller radikal tilnærming før vi velger.",
-          "points": { "rod": -1, "bla": -1, "groenn": 3 }
+          "points": { "red": -1, "blue": -1, "green": 3 }
         }
       ]
     },
@@ -84,17 +84,17 @@
         {
           "label": "A",
           "text": "Møte teamet for å bygge relasjoner og forstå alles perspektiv.",
-          "points": { "rod": 3, "bla": -1, "groenn": -1 }
+          "points": { "red": 3, "blue": -1, "green": -1 }
         },
         {
           "label": "B",
           "text": "Lage en detaljert plan med milepæler, roller og risikohåndtering.",
-          "points": { "rod": -1, "bla": 3, "groenn": -1 }
+          "points": { "red": -1, "blue": 3, "green": -1 }
         },
         {
           "label": "C",
           "text": "Skissere flere alternative konsepter og velge den mest framtidsrettede løsningen.",
-          "points": { "rod": -1, "bla": -1, "groenn": 3 }
+          "points": { "red": -1, "blue": -1, "green": 3 }
         }
       ]
     },
@@ -106,17 +106,17 @@
         {
           "label": "A",
           "text": "Styrke kundekontakt og samarbeid for å bygge tillit og relasjoner.",
-          "points": { "rod": 3, "bla": -1, "groenn": -1 }
+          "points": { "red": 3, "blue": -1, "green": -1 }
         },
         {
           "label": "B",
           "text": "Analysere nåværende prosesser og optimalisere der det gir størst effekt.",
-          "points": { "rod": -1, "bla": 3, "groenn": -1 }
+          "points": { "red": -1, "blue": 3, "green": -1 }
         },
         {
           "label": "C",
           "text": "Sette en ambisiøs visjon og utvikle nye tjenester eller forretningsmodeller.",
-          "points": { "rod": -1, "bla": -1, "groenn": 3 }
+          "points": { "red": -1, "blue": -1, "green": 3 }
         }
       ]
     },
@@ -128,17 +128,17 @@
         {
           "label": "A",
           "text": "Snakke med kollegaer om hvordan endring vil påvirke dem personlig.",
-          "points": { "rod": 3, "bla": -1, "groenn": -1 }
+          "points": { "red": 3, "blue": -1, "green": -1 }
         },
         {
           "label": "B",
           "text": "Kartlegge hva i prosessen som faktisk hindrer framdrift og dokumentere funn.",
-          "points": { "rod": -1, "bla": 3, "groenn": -1 }
+          "points": { "red": -1, "blue": 3, "green": -1 }
         },
         {
           "label": "C",
           "text": "Presentere en ny visjonær idé og få støtte til å prøve noe helt annerledes.",
-          "points": { "rod": -1, "bla": -1, "groenn": 3 }
+          "points": { "red": -1, "blue": -1, "green": 3 }
         }
       ]
     }
